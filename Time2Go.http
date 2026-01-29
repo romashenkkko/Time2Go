@@ -1,0 +1,6 @@
+@Time2Go_HostAddress = http://localhost:5184
+
+GET {{Time2Go_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
